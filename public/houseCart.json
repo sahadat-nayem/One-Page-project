@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "status": "For Sale",
+    "price": "$1,405,000",
+    "title": "Modern 3-Bedroom Apartment in Gulshan, Dhaka",
+    "area": "4,500 sq. ft.",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "image_url": "https://images.unsplash.com/photo-1570129477492-45c003edd2be"
+  },
+  {
+    "id": 2,
+    "status": "For Rent",
+    "price": "$12,000/mo",
+    "title": "Luxury 4-Bedroom Villa in Downtown, Mumbai",
+    "area": "2,400 sq. ft.",
+    "bedrooms": 4,
+    "bathrooms": 2.5,
+    "image_url": "https://i.ibb.co/ds6CXdJz/mordern-home.jpg"
+  },
+  {
+    "id": 3,
+    "status": "For Sale",
+    "price": "$2,100,000",
+    "title": "Luxury 2-Bedroom Villa in Salt Lake, West Bengal",
+    "area": "1,500 sq. ft.",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "image_url": "https://i.ibb.co./9kMzGhC5/images.jpg"
+  },
+  {
+    "id": 4,
+    "status": "For Sale",
+    "price": "$1,405,000",
+    "title": "Chic 1-Bedroom Apartment in Kuala Lumpur, Malaysia",
+    "area": "1,236 sq. ft.",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "image_url": "https://i.ibb.co/xS7tCgtj/Getty-Images-162528100-a545d283c989476fb7c3e898e3095306.jpg"
+  },
+  {
+    "id": 5,
+    "status": "For Rent",
+    "price": "$12,000/mo",
+    "title": "Modern 3-Bedroom Apartment in Gulshan, Dhaka",
+    "area": "3,200 sq. ft.",
+    "bedrooms": 4,
+    "bathrooms": 2.5,
+    "image_url": "https://i.ibb.co.com/twNRQbXW/Atlanta-Series.webp"
+  },
+  {
+    "id": 6,
+    "status": "For Sale",
+    "price": "$2,100,000",
+    "title": "Spacious 3-Bedroom Townhouse in Toronto, Canada",
+    "area": "4,000 sq. ft.",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "image_url": "https://i.ibb.co.com/Q78bCTrN/3-smallmodhomes-1-881x587.jpg"
+  }
+]
