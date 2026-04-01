@@ -1,4 +1,5 @@
 import Banner from "../components/Banner";
+import Contact from "../components/Contact";
 import Form from "../components/Form";
 import Homeowner from "../components/Homeowner";
 import HouseCart from "../components/HouseCart";
@@ -21,6 +22,7 @@ const Home = () => {
             <TrustedPartner></TrustedPartner>
             <Form></Form>   
             <Homeowner></Homeowner> 
+            <Contact></Contact>
         </div>
     );
 };

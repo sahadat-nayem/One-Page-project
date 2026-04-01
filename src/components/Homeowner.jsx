@@ -38,7 +38,7 @@ const Homeowner = () => {
   };
 
   return (
-    <div className=" bg-white px-10 py-20 lg:relative lg:bottom-20 rounded-2xl max-w-full">
+    <div className=" bg-white px-10 pt-20 lg:relative lg:bottom-20 rounded-2xl max-w-full">
       <div className="max-w-4xl mx-auto px-4 py-20 font-sans text-cente">
         {/* Title */}
         <h2 className="text-4xl md:text-5xl font-normal text-gray-900 mb-16">

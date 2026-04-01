@@ -1,5 +1,6 @@
 import { Outlet } from "react-router-dom";
 import Navber from "../components/Navber";
+import Footer from "../components/Footer";
 
 
 const HomeLayout = () => {
@@ -7,6 +8,7 @@ const HomeLayout = () => {
         <div>
             <Navber></Navber>
             <Outlet></Outlet>
+            <Footer></Footer>
         </div>
     );
 };
