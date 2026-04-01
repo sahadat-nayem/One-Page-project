@@ -10,7 +10,7 @@ const HouseCart = () => {
   }, []);
 
   return (
-    <div className="max-w-7xl mx-auto px-4 py-12 font-sans">
+    <div className=" mx-auto px-4 py-12 font-sans max-w-6xl">
       <h2 className="text-3xl font-semibold text-center mb-10 text-gray-800">
         Exclusive properties by HomeQuest
       </h2>
